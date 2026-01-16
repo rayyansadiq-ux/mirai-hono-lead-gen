@@ -1,0 +1,24 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": ".next",
+  "env": {
+    "GOOGLE_SHEETS_API_KEY": "@google_sheets_api_key",
+    "GOOGLE_SHEETS_ID": "@google_sheets_id",
+    "GOOGLE_SERVICE_ACCOUNT_EMAIL": "@google_service_account_email",
+    "GOOGLE_PRIVATE_KEY": "@google_private_key",
+    "EMAIL_SERVICE": "@email_service",
+    "GMAIL_USER": "@gmail_user",
+    "GMAIL_APP_PASSWORD": "@gmail_app_password",
+    "COMPANY_NAME": "Mirai Honō",
+    "COMPANY_WEBSITE": "www.miraihono.com",
+    "COMPANY_EMAIL": "info@miraihono.com",
+    "COMPANY_WHATSAPP": "+92-328-1164724",
+    "OUTREACH_SIGNATURE": "Rayyan Sadiq\nDirector\nMirai Honō"
+  },
+  "crons": [
+    {
+      "path": "/api/cron/daily-discovery",
+      "schedule": "0 9 * * *"
+    }
+  ]
+}
