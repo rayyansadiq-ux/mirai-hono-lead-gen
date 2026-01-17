@@ -111,3 +111,66 @@ https://nextjs.org/docs/messages/module-not-found
 
  POST /api/lead-generation 500 in 131ms
  GET / 200 in 581ms
+ ⨯ ./lib/googleSheetsIntegration.ts:7:1
+Module not found: Can't resolve 'google-spreadsheet'
+[0m [90m  5 |[39m [90m */[39m
+ [90m  6 |[39m
+[31m[1m>[22m[39m[90m  7 |[39m [36mimport[39m { [33mGoogleSpreadsheet[39m } [36mfrom[39m [32m'google-spreadsheet'[39m[33m;[39m
+ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m  8 |[39m [36mimport[39m type { [33mScoredLead[39m } [36mfrom[39m [32m'./leadScoring'[39m[33m;[39m
+ [90m  9 |[39m
+ [90m 10 |[39m [90m/**[39m[0m
+
+
+
+Import trace:
+  App Route:
+    ./lib/googleSheetsIntegration.ts
+    ./app/api/lead-generation/route.ts
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./lib/outreachEngine.ts:7:1
+Module not found: Can't resolve 'nodemailer'
+[0m [90m  5 |[39m [90m */[39m
+ [90m  6 |[39m
+[31m[1m>[22m[39m[90m  7 |[39m [36mimport[39m nodemailer [36mfrom[39m [32m'nodemailer'[39m[33m;[39m
+ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m  8 |[39m [36mimport[39m type { [33mScoredLead[39m } [36mfrom[39m [32m'./leadScoring'[39m[33m;[39m
+ [90m  9 |[39m
+ [90m 10 |[39m [36minterface[39m [33mOutreachConfig[39m {[0m
+
+
+
+Import trace:
+  App Route:
+    ./lib/outreachEngine.ts
+    ./app/api/lead-generation/route.ts
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+ POST /api/lead-generation 500 in 138ms
+ GET / 200 in 204ms
+ GET /favicon.ico?favicon.bf3c9292.ico 500 in 68ms
+
+🚀 Starting Lead Generation Workflow
+📍 Niche: HVAC
+📍 Location: US
+
+[Step 1] Generating sample leads...
+
+[Step 2] Deduplicating leads...
+🔄 Deduplicated: 50 → 10 leads
+
+[Step 3] Scoring and categorizing leads...
+
+📊 Lead Summary:
+   Total: 10
+   🔥 Hot: 0 (0.0%)
+   🌡 Warm: 5 (50.0%)
+   ❄ Cold: 5 (50.0%)
+   Average Score: 41.6
+ POST /api/lead-generation 200 in 373ms
